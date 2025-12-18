@@ -1,0 +1,27 @@
+################################################################################
+# Automatically-generated file. Do not edit!
+# Toolchain: GNU Tools for STM32 (10.3-2021.10)
+################################################################################
+
+# Add inputs and outputs from these tool invocations to the build variables 
+C_SRCS += \
+../Drivers/TimeBase/timeBase.c 
+
+OBJS += \
+./Drivers/TimeBase/timeBase.o 
+
+C_DEPS += \
+./Drivers/TimeBase/timeBase.d 
+
+
+# Each subdirectory must supply rules for building sources it contributes
+Drivers/TimeBase/%.o Drivers/TimeBase/%.su: ../Drivers/TimeBase/%.c Drivers/TimeBase/subdir.mk
+	arm-none-eabi-gcc "$<" -mcpu=cortex-m3 -std=gnu11 -DUSE_HAL_DRIVER -DSTM32L152xE -c -I../Core/Inc -I../Drivers/STM32L1xx_HAL_Driver/Inc -I../Drivers/STM32L1xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L1xx/Include -I../Drivers/CMSIS/Include -I"Z:/WorkSpace_ESIX-MeSN_MCU32/MCU32-TP4/Drivers/clavier" -I"Z:/WorkSpace_ESIX-MeSN_MCU32/MCU32-TP4/Drivers/LCD" -I"Z:/WorkSpace_ESIX-MeSN_MCU32/MCU32-TP4/Drivers/MotorDriver" -I"Z:/WorkSpace_ESIX-MeSN_MCU32/MCU32-TP4/Drivers/STM32L1xx_HAL_Driver" -I"Z:/WorkSpace_ESIX-MeSN_MCU32/MCU32-TP4/Drivers/TimeBase" -Os -ffunction-sections -fdata-sections -Wall -fstack-usage -MMD -MP -MF"$(@:%.o=%.d)" -MT"$@" --specs=nano.specs -mfloat-abi=soft -mthumb -o "$@"
+
+clean: clean-Drivers-2f-TimeBase
+
+clean-Drivers-2f-TimeBase:
+	-$(RM) ./Drivers/TimeBase/timeBase.d ./Drivers/TimeBase/timeBase.o ./Drivers/TimeBase/timeBase.su
+
+.PHONY: clean-Drivers-2f-TimeBase
+

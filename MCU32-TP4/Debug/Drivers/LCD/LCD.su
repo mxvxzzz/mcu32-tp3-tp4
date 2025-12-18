@@ -1,0 +1,7 @@
+../Drivers/LCD/LCD.c:19:6:init_LCD	16	static,ignoring_inline_asm
+../Drivers/LCD/LCD.c:45:13:sendByte_LCD	16	static,ignoring_inline_asm
+../Drivers/LCD/LCD.c:53:6:clrscr_LCD	16	static
+../Drivers/LCD/LCD.c:65:6:putC_LCD	16	static
+../Drivers/LCD/LCD.c:76:6:deinit_LCD	4	static
+../Drivers/LCD/LCD.c:80:6:putString_LCD	16	static
+../Drivers/LCD/LCD.c:86:6:afficher_Message	16	static

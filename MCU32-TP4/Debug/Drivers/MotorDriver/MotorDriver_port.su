@@ -1,0 +1,5 @@
+../Drivers/MotorDriver/MotorDriver_port.c:24:6:MotorDriver_Port_GPIO_Init	8	static
+../Drivers/MotorDriver/MotorDriver_port.c:43:6:MotorDriver_Port_PWM_Init	8	static
+../Drivers/MotorDriver/MotorDriver_port.c:61:6:MotorDriver_Port_SetPin_IN1	16	static
+../Drivers/MotorDriver/MotorDriver_port.c:75:6:MotorDriver_Port_SetPin_IN2	16	static
+../Drivers/MotorDriver/MotorDriver_port.c:89:6:MotorDriver_Port_SetPWM	16	static

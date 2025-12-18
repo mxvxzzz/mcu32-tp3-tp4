@@ -1,0 +1,2 @@
+../Drivers/clavier/clavier.c:41:9:get_touche	16	static,ignoring_inline_asm
+../Drivers/clavier/clavier.c:77:7:clavier_init	4	static

@@ -1,0 +1,7 @@
+../Drivers/MotorDriver/MotorDriver.c:36:6:MotorDriver_Init	8	static
+../Drivers/MotorDriver/MotorDriver.c:48:6:MotorDriver_Move	24	static
+../Drivers/MotorDriver/MotorDriver.c:71:6:MotorDriver_Stop	8	static
+../Drivers/MotorDriver/MotorDriver.c:85:24:MotorDriver_Absolute	16	static
+../Drivers/MotorDriver/MotorDriver.c:96:23:MotorDriver_RotDir	24	static
+../Drivers/MotorDriver/MotorDriver.c:121:13:MotorDriver_SetDir	16	static
+../Drivers/MotorDriver/MotorDriver.c:146:13:MotorDriver_SetSpeed	16	static
